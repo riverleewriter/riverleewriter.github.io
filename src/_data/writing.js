@@ -11,6 +11,12 @@ const types = {
 };
 
 module.exports = portfolio.map((item) => {
+  if (!types[item.type]) {
+    throw new Error(
+      `portfolio.json: "${item.title}" has type "${item.type}". ` +
+        `Use one of: ${Object.keys(types).join(", ")}.`,
+    );
+  }
   const [group, label] = types[item.type];
   return { ...item, group, label, yearNum: item.year };
 });

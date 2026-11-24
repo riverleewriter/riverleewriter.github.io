@@ -1074,7 +1074,7 @@ a {
 /* Phone: square hero crop (see the <picture> on the home page). */
 @media (max-width: 40em) {
   .hero-photo img {
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 1 / 1;
     object-position: center;
   }
   /* Photo reads as a sign-off under the bio here, so order it after the text. */
