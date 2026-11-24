@@ -1,0 +1,16 @@
+{# Rows of pieces from _data/writing.js. Expects `pieces`. #}
+<ul class="writing-list">
+  {% for item in pieces %}
+  <li data-group="{{ item.group }}">
+    {% if item.url %}<a href="{{ item.url }}" rel="noopener">{% else %}<div class="wl-row">{% endif %}
+      <span class="wl-year">{{ item.yearNum or "" }}</span>
+      <span class="wl-main">
+        <span class="wl-tag">{{ item.label }}{% if item.byline %} · as {{ item.byline }}{% endif %}</span>
+        <span class="wl-title">{{ item.title }}</span>
+      </span>
+      <span class="wl-pub"><cite>{{ item.publication }}</cite>{% if item.note %} · {{ item.note }}{% endif %}</span>
+      {% if item.url %}<span class="wl-arrow" aria-hidden="true">↗</span>
+    </a>{% else %}</div>{% endif %}
+  </li>
+  {% endfor %}
+</ul>

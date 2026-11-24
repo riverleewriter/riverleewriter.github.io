@@ -4,11 +4,11 @@
   "author": "River Lee",
   "url": "https://riverleewriter.ca",
   "copyrightYears": "2025–2026",
+  "email": "brookeanne.lee@gmail.com",
   "nav": [
     { "label": "About", "url": "/about/" },
-    { "label": "Writing Portfolio", "url": "/portfolio/" },
-    { "label": "Services", "url": "/services/" },
-    { "label": "Contact", "url": "/contact/" }
+    { "label": "Writing", "url": "/portfolio/" },
+    { "label": "Services", "url": "/services/" }
   ],
   "socials": [
     { "label": "Instagram", "url": "https://www.instagram.com/riverleewriter" },
