@@ -1150,3 +1150,42 @@ a {
     translate: 0 16px;
   }
 }
+
+/* ---- 404 ---- */
+.not-found {
+  padding-bottom: clamp(4rem, 10vw, 8rem);
+}
+.not-found .hero-name em {
+  font-style: italic;
+  color: var(--plum);
+}
+@media (max-width: 40em) {
+  /* Fill the screen: heading spans the width, content sits mid-page. */
+  .site-main:has(.not-found) {
+    display: flex;
+  }
+  .not-found {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+  .not-found .hero-top {
+    margin-bottom: 1.5rem;
+  }
+  .not-found .hero-name {
+    font-size: clamp(4.5rem, 1rem + 22vw, 8rem);
+    margin-top: auto;
+    justify-content: center;
+  }
+  .not-found .hero-row {
+    margin-bottom: auto;
+  }
+  .not-found .hero-intro {
+    font-size: 1.125rem;
+    color: var(--soft);
+  }
+  /* Site pill at natural width; touch height comes from the pointer: coarse rule. */
+  .not-found .hero-ctas {
+    justify-content: center;
+  }
+}
